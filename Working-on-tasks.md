@@ -6,7 +6,7 @@ When picking up tasks, please follow the following steps.
 - Create a new branch starting with the task number
   - `git checkout -b TASK-3/make-app-responsive`
 - Do regular commits to your branch with good descriptions
-- You are happy with the code, create a pull request
+- When you are happy with the code, create a pull request
   - Click on the tab Pull requests
   - Click on the green `New pull request` button
   - Select your branch
